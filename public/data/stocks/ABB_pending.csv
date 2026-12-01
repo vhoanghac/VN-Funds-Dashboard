@@ -1,0 +1,3 @@
+kind,ex_date,record_date,ratio,subscription_price,source
+rights_issue,2026-12-03,2026-12-04,0.5,10000,VCI event 69deda748e0e35deadec0881; price assumption
+stock_dividend,2026-12-03,2026-12-04,0.12,,VCI event 6a8e31963107b427958948ed
