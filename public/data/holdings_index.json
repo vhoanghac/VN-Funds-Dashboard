@@ -41,7 +41,7 @@
   },
   {
     "id": "DCDE",
-    "update_at": "2026-10-01",
+    "update_at": "2026-11-01",
     "source": "digiinvest"
   },
   {
@@ -71,7 +71,7 @@
   },
   {
     "id": "HDBOND",
-    "update_at": "2026-10-01",
+    "update_at": "2026-11-01",
     "source": "fmarket"
   },
   {
@@ -136,12 +136,12 @@
   },
   {
     "id": "PHVSF",
-    "update_at": "2026-10-01",
+    "update_at": "2026-11-01",
     "source": "digiinvest"
   },
   {
     "id": "RVPIF",
-    "update_at": "2026-10-01",
+    "update_at": "2026-11-01",
     "source": "fmarket"
   },
   {
@@ -161,7 +161,7 @@
   },
   {
     "id": "TBLF",
-    "update_at": "2026-10-01",
+    "update_at": "2026-11-01",
     "source": "fmarket"
   },
   {
