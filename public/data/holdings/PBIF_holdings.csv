@@ -21,3 +21,7 @@ date,stock_code,industry,weight_pct,asset_value,type_asset
 2026-10-01,MSN,Thực phẩm - Đồ uống,2.26,700000000,STOCK
 2026-10-01,CTD,Xây dựng,2.07,640000000,STOCK
 2026-10-01,HPG,Vật liệu xây dựng,0.01,2100000,STOCK
+2026-11-01,HPG,Vật liệu xây dựng,4.6,1305255000,STOCK
+2026-11-01,CTD,Xây dựng,1.21,342500000,STOCK
+2026-11-01,VND,Chứng khoán,0.24,68000000,STOCK
+2026-11-01,MBB,Ngân hàng,0.01,2013000,STOCK
