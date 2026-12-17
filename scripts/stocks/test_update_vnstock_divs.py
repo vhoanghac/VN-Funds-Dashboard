@@ -316,6 +316,21 @@ class FetchVciPageTests(unittest.TestCase):
         self.assertEqual(fetch_vci_page("ACB", "2024-10-01", "2024-12-31", 0, 50), [])
         self.assertEqual(m_get.call_count, 2)
 
+    @patch("scripts.stocks.update_vnstock_divs.time.sleep")
+    @patch("scripts.stocks.update_vnstock_divs.requests.get")
+    def test_retryable_status_keeps_response_body_in_error(self, m_get, m_sleep):
+        m_get.side_effect = [
+            self._response(status=400, reason="Bad Request", text='{"code":400,"message":"blocked"}')
+            for _ in range(6)
+        ]
+
+        with self.assertRaises(ConnectionError) as caught:
+            fetch_vci_page("ACB", "2024-10-01", "2024-12-31", 0, 50)
+
+        self.assertIn('"message":"blocked"', str(caught.exception))
+        self.assertEqual(m_get.call_count, 6)
+        self.assertEqual(m_sleep.call_count, 5)
+
     @patch("scripts.stocks.update_vnstock_divs.fetch_vci_page")
     def test_pages_until_a_short_page_and_dedupes(self, m_page):
         first = [{"id": f"e{index}"} for index in range(50)]

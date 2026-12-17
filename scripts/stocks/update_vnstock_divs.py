@@ -204,7 +204,10 @@ def fetch_vci_page(symbol: str, from_date: str, to_date: str, page: int, size: i
             last_error = f"{type(error).__name__}: {error}"
         else:
             if response.status_code in RETRYABLE_STATUS:
+                body = response.text[:200].strip()
                 last_error = f"HTTP {response.status_code} {response.reason}"
+                if body:
+                    last_error += f": {body!r}"
             elif response.status_code != 200:
                 raise ConnectionError(
                     f"VCI returned HTTP {response.status_code} for {symbol} page {page}: "
