@@ -5,6 +5,7 @@ import {
   findCorrections,
   findMissingExistingRows,
   mergeRows,
+  preserveAdjustedHistory,
   runUpdates,
 } from './update_cafef_stocks.mjs'
 
@@ -62,6 +63,13 @@ test('is idempotent after an adjusted correction', () => {
 
     assert.deepEqual(findCorrections(updated, updated), [])
     assert.deepEqual(mergeRows(updated, updated), updated)
+})
+
+test('preserves stored adjusted prices when HOSE source drops adjustments', () => {
+    const existing = [row('2026-07-01', 139290, 150000)]
+    const fetched = [row('2026-07-01', 150000, 150000)]
+
+    assert.deepEqual(preserveAdjustedHistory(existing, fetched), [row('2026-07-01', 139290, 150000)])
 })
 
 test('runUpdates continues past a failed symbol and reports failure', async () => {

@@ -73,6 +73,7 @@ async function updateSymbol(spec, args) {
   const recentStart = addDays(lastDate, -RECENT_LOOKBACK_DAYS)
   let checkedStart = recentStart
   let fetchedRows = await fetchHistory(symbol, recentStart, to, exchange)
+  fetchedRows = preserveAdjustedHistory(existingRows, fetchedRows)
   let corrections = findCorrections(existingRows, fetchedRows)
   ensureUnadjustedPricesUnchanged(symbol, corrections)
 
@@ -84,6 +85,7 @@ async function updateSymbol(spec, args) {
       `Refreshing full history (${checkedStart}..${to}) to keep adjusted prices consistent.`,
     ].join(' '))
     fetchedRows = await fetchHistory(symbol, checkedStart, to, exchange)
+    fetchedRows = preserveAdjustedHistory(existingRows, fetchedRows)
     corrections = findCorrections(existingRows, fetchedRows)
     ensureUnadjustedPricesUnchanged(symbol, corrections)
     const missingRows = findMissingExistingRows(existingRows, fetchedRows, checkedStart, to)
@@ -223,6 +225,21 @@ function formatCorrectionDetails(corrections) {
   ))
 }
 
+function preserveAdjustedHistory(existingRows, fetchedRows) {
+  const existingByDate = new Map(existingRows.map(row => [row.date, row]))
+  return fetchedRows.map(fetched => {
+    const existing = existingByDate.get(fetched.date)
+    if (!existing) return fetched
+    const sourceDroppedAdjustment =
+      fetched.adjustedPrice === fetched.unadjustedPrice &&
+      existing.adjustedPrice !== existing.unadjustedPrice &&
+      fetched.unadjustedPrice === existing.unadjustedPrice
+    return sourceDroppedAdjustment
+      ? { ...fetched, adjustedPrice: existing.adjustedPrice }
+      : fetched
+  })
+}
+
 function mergeRows(existingRows, fetchedRows) {
   const fetchedByDate = new Map(fetchedRows.map(row => [row.date, row]))
   const mergedByDate = new Map(existingRows.map(row => [row.date, row]))
@@ -302,4 +319,4 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   })
 }
 
-export { ensureUnadjustedPricesUnchanged, findCorrections, findMissingExistingRows, mergeRows }
+export { ensureUnadjustedPricesUnchanged, findCorrections, findMissingExistingRows, mergeRows, preserveAdjustedHistory }
