@@ -179,6 +179,11 @@ kết quả thì tin được.
 bằng text header, không hardcode). Số thuộc (code, period) đã có trong tidied với
 `asOf` mới hơn = bị quỹ hiệu chỉnh (restatement), không phải lỗi.
 
+**Thời kỳ 2021-2022 để trống cột mã:** verifier dựng bản đồ nhãn tiếng Anh → mã từ
+tidied, chuẩn hoá nhãn theo đúng cách converter backfill (`english_part`, NFC, bỏ khoảng
+trắng). Nhờ vậy số ở cột kỳ trước của báo cáo mới hơn vẫn được nhận ra là restatement,
+không bị báo MISSING oan. Nhãn mơ hồ vẫn bỏ qua, giống `backfill_codes`.
+
 **Tại sao làm vậy:** báo cáo là nguồn chính thức, phải chắc chắn converter không
 sót/không bịa số nào. Chạy trên **toàn bộ** các file (không phải subset) mới có ý
 nghĩa — subset sẽ báo EXTRA ồ ạt vì tidied còn kỳ khác.
@@ -219,7 +224,7 @@ python -X utf8 scripts/fund_report/fund_reports_verify.py <file.pdf> --fund DCDS
 fmarket/digiinvest append) → giữ nguyên. Không xoá lịch sử của nhau.
 
 **Tại sao làm vậy:** báo cáo chính thức là nguồn tin cậy nhất — đầy đủ, do quỹ công
-bố, có lịch sử theo kỳ (DCDS: 92 kỳ 2018-2026, gấp ~5 lần digiinvest 18 kỳ).
+bố, có lịch sử theo kỳ (DCDS: 96 kỳ 2018-2026, gấp ~5 lần digiinvest 18 kỳ).
 
 **Workflow ra sao:** sau khi Convert + Verify xanh, chạy bước này → tab Overlap có
 danh mục đầy đủ + lịch sử. Chạy lại khi muốn cập nhật quỹ có `tidied/`.

@@ -25,6 +25,12 @@ process/2026-08-12_BaoCaoTaiChinhTidied.md):
     the hierarchy
 Both are detected from the header cell text, not hardcoded column indexes.
 
+Restatements (a later report shows a newer value for the same code and period)
+are accepted when tidied already has that key with a newer asOf. The
+2021-2022 reports leave the code column empty; the verifier matches the
+English label the same way the converter backfills the code (see
+backfill_codes in fund_reports_update.py).
+
 PDF inputs work the same way (Docling parses PDF natively; the first PDF run
 downloads the layout model once). With PDFs the BCTaiSan/STT exceptions do
 not apply, so any mismatch between the PDF and the tidied numbers is a real
@@ -45,6 +51,7 @@ from pathlib import Path
 import fund_reports_update as ufr  # reuses fund_from_name / fund_dirs
 
 ROOT = Path(__file__).resolve().parent.parent.parent
+LABEL_MAP_CACHE = {}
 
 NUM_RE = re.compile(r"^-?\d+(\.\d+)?$")
 
@@ -205,7 +212,54 @@ def table_for_sheet(name):
     return None
 
 
-def build_value_map(doc):
+def _norm_label(text):
+    """Normalise one report label for matching against tidied line items."""
+    text = unicodedata.normalize("NFC", text or "")
+    text = ufr.english_part(text)
+    text = ufr._ascii_view(text)
+    return re.sub(r"\s+", "", text).lower()
+
+
+def label_code_maps(tidy_dir):
+    """Per table: normalised English label -> code when unambiguous.
+
+    2021-2022 reports leave the code column empty. The converter backfills
+    codes from the English label (backfill_codes); the verifier needs the same
+    mapping to recognise a restatement instead of a dropped number.
+    """
+    import pandas as pd  # noqa: PLC0415
+
+    maps = {}
+    for table, filename in (
+        ("assets", "tidy_assets.csv"),
+        ("income", "tidy_income.csv"),
+        ("indicators", "tidy_indicators.csv"),
+    ):
+        path = tidy_dir / filename
+        if not path.exists():
+            maps[table] = {}
+            continue
+        df = pd.read_csv(path, dtype=str, keep_default_na=False)
+        label_to_codes = {}
+        for li, code in zip(df["line_item"], df["code"]):
+            if code:
+                label_to_codes.setdefault(_norm_label(li), set()).add(code)
+        maps[table] = {
+            li: next(iter(codes))
+            for li, codes in label_to_codes.items()
+            if len(codes) == 1
+        }
+    return maps
+
+
+def label_code_maps_cached(tidy_dir):
+    key = str(tidy_dir)
+    if key not in LABEL_MAP_CACHE:
+        LABEL_MAP_CACHE[key] = label_code_maps(tidy_dir)
+    return LABEL_MAP_CACHE[key]
+
+
+def build_value_map(doc, label_maps=None):
     """value -> set of (code, period_end, measure) keys the report claims.
 
     For the period-bearing tables a value cell in column D/E/F is tied to its
@@ -237,16 +291,26 @@ def build_value_map(doc):
             continue
         p = periods.get(sheet_name, {})
         row_code = {}
+        row_label = {}
         for c in table.data.table_cells:
             if c.start_col_offset_idx == CODE_COL:
                 row_code.setdefault(c.start_row_offset_idx, (c.text or "").strip())
+            elif c.start_col_offset_idx == 1:
+                row_label.setdefault(c.start_row_offset_idx, (c.text or "").strip())
+        code_map = (label_maps or {}).get(tk, {})
         for cell in table.data.table_cells:
             txt = (cell.text or "").strip()
             if not NUM_RE.match(txt):
                 continue
             code = row_code.get(cell.start_row_offset_idx)
             if not code:
-                continue
+                # Legacy 2021-2022 rows have an empty code cell; match the
+                # English label the same way the converter backfills it.
+                code = code_map.get(
+                    _norm_label(row_label.get(cell.start_row_offset_idx, ""))
+                )
+                if not code:
+                    continue
             col = cell.start_col_offset_idx
             if tk == "assets":
                 keys = []
@@ -331,7 +395,7 @@ def check_file(path, fund):
 
     missing = sorted(numbers - tidied_strings)
     missing_expected = sorted(n for n in missing if n in expected)
-    vmap = build_value_map(doc)
+    vmap = build_value_map(doc, label_code_maps_cached(tidy_dir))
     tidied_keys = build_tidied_keys(tidy_dir)
     restated = []
     missing_real = []

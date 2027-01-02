@@ -5,7 +5,7 @@ Generate holdings CSVs for the Overlap tab from official fund reports (tidied).
 Source: public/data/<FUND>/tidied/tidy_portfolio.csv — the BCDanhMucDauTu
 (investment portfolio) sheet of monthly Thong tu 98/2020/TT-BTC reports,
 produced by fund_reports_update.py. This is the OFFICIAL portfolio the fund
-publishes (92 periods for DCDS, 2018-12 .. 2026-07), richer than the
+publishes (96 periods for DCDS, 2018-12 .. 2026-11), richer than the
 digiinvest/fmarket sources currently backing the Overlap tab.
 
 Output (same schema as update_holdings.py / backfill_holdings_digiinvest.py):
