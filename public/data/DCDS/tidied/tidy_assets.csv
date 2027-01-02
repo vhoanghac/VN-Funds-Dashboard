@@ -6954,80 +6954,311 @@ code,line_item,period_end,value,asOf
 2220,Receivables from rental of investment property (not applicable),2026-07-31,0,2026-09-03
 2221,Real Estate Proceeds Receivables (not applicale),2026-07-31,0,2026-09-03
 2222,Real Estate Trading Payables (not applicable),2026-07-31,0,2026-09-03
-2200,ASSETS,2026-08-31,,2026-09-03
-2201,Cash and Cash Equivalents,2026-08-31,380255041907,2026-09-03
-2202,Cash,2026-08-31,,2026-09-03
-2203,Cash at bank,2026-08-31,380255041907,2026-09-03
-2203.1,Cash at bank for Fund's subscription,2026-08-31,7793880875,2026-09-03
-2203.2,Cash at bank for Fund's dividend payment and redemption,2026-08-31,191043998,2026-09-03
-2203.3,Cash at bank for Fund's operation,2026-08-31,372270117034,2026-09-03
-2203.4,Margin account for trading derivatives,2026-08-31,0,2026-09-03
-2203.5,"Cash, cash equivalents",2026-08-31,0,2026-09-03
-2205,Investments,2026-08-31,5796500899250,2026-09-03
-2205.1,"Listed Shares, fund certificates",2026-08-31,5735361951750,2026-09-03
-2205.2,"Unlisted Shares, fund certifictes",2026-08-31,0,2026-09-03
-2205.3,Bonds,2026-08-31,53382400000,2026-09-03
-2205.4,Money market instruments,2026-08-31,0,2026-09-03
-2205.5,Deposits with term over three (03) months,2026-08-31,0,2026-09-03
-2205.6,Investment - Rights,2026-08-31,7756547500,2026-09-03
-2205.7,Index future contracts,2026-08-31,0,2026-09-03
-2205.8,Other investments,2026-08-31,0,2026-09-03
-2205.9,Reverse repo contracts,2026-08-31,0,2026-09-03
-2206,"Dividend, Coupon receivables",2026-08-31,7000031425,2026-09-03
-2206.1,Dividend receivables,2026-08-31,6005510000,2026-09-03
-2206.2,Coupon receivables,2026-08-31,994521425,2026-09-03
-2207,Interest receivables,2026-08-31,0,2026-09-03
-2207.1,Interest receivable from bank deposits,2026-08-31,0,2026-09-03
-2207.2,Interest receivable from Money market instruments,2026-08-31,0,2026-09-03
-2207.3,Interest receivable from reverse repo contracts,2026-08-31,0,2026-09-03
-2208,Securities Trading Receivables,2026-08-31,184872609000,2026-09-03
-2210,Other Receivables,2026-08-31,-866400000,2026-09-03
-2210.1,Impairment of devaluation of pledged assets,2026-08-31,0,2026-09-03
-2210.2,Provision for doubtful debt,2026-08-31,-866400000,2026-09-03
-2210.3,Other Receivables,2026-08-31,0,2026-09-03
-2211,Other Assets,2026-08-31,0,2026-09-03
-2212,TOTAL ASSETS,2026-08-31,6367762181582,2026-09-03
-2213,LIABILITIES,2026-08-31,,2026-09-03
-2214,Securities Trading Payables,2026-08-31,323717418000,2026-09-03
-2215,Other Payables,2026-08-31,24178129442,2026-09-03
-2215.1,Payables to investors,2026-08-31,12170462283,2026-09-03
-2215.1.1,Subscription Pending allotment,2026-08-31,7793880875,2026-09-03
-2215.1.2,Payables to investors for investment bought on behalf,2026-08-31,0,2026-09-03
-2215.1.3,Payables to investors for collected dividend,2026-08-31,0,2026-09-03
-2215.1.4,Redemption payable to investors,2026-08-31,4376581408,2026-09-03
-2215.2,Tax payables and obligations to the State Budget,2026-08-31,50242666,2026-09-03
-2215.3,Subscription and Redemption fee payable to distributors and Fund Management Company,2026-08-31,694080927,2026-09-03
-2215.4,Income payable to investors,2026-08-31,39925000,2026-09-03
-2215.5,Remuneration Payable to Fund's Board of Representatives,2026-08-31,19989041,2026-09-03
-2215.6,Management fee payable,2026-08-31,9682917808,2026-09-03
-2215.7,Fund Administration fee payable,2026-08-31,136553969,2026-09-03
-2215.8,Supervisory service fee payable,2026-08-31,218486349,2026-09-03
-2215.9,Transaction fee,2026-08-31,533725547,2026-09-03
-2215.9.1,Brokerage fee payable,2026-08-31,533725547,2026-09-03
-2215.9.2,Clearing Settlement fee payable,2026-08-31,0,2026-09-03
-2215.10,Accrued expense for Custodian fee,2026-08-31,291023952,2026-09-03
-2215.10.1,Custodian service - Safe Custody Fee,2026-08-31,198623952,2026-09-03
-2215.10.2,Custodian service - Transaction fee,2026-08-31,81400000,2026-09-03
-2215.10.3,"Custodian service -  Depository fee, Position and Margin management fee paid to VSDC",2026-08-31,11000000,2026-09-03
-2215.11,Audit fee payable,2026-08-31,36012560,2026-09-03
-2215.12,General meeting expense payable,2026-08-31,102333223,2026-09-03
-2215.13,Annual report fee payable,2026-08-31,0,2026-09-03
-2215.14,Transfer Agency fee payable,2026-08-31,13200000,2026-09-03
-2215.15,Service fee payable to HOSE for calculating iNAV,2026-08-31,0,2026-09-03
-2215.16,Authorising index service fee payable to HOSE,2026-08-31,0,2026-09-03
-2215.17,Other payables,2026-08-31,189176117,2026-09-03
-2215.17.1,Price feed fee payable,2026-08-31,0,2026-09-03
-2215.17.2,"Accrued expense for Fund's Board of Representatives travelling, meeting",2026-08-31,0,2026-09-03
-2215.17.3,Accrued expense for Annual Management Fee pay to SSC,2026-08-31,4993151,2026-09-03
-2215.17.4,Other payables,2026-08-31,184182966,2026-09-03
-2215.18,Short-term loans - Repo contracts,2026-08-31,0,2026-09-03
-2215.18.1,Principal of repo contracts,2026-08-31,0,2026-09-03
-2215.18.2,Accrued Interest Expense,2026-08-31,0,2026-09-03
-2215.18.3,Principal of Short-term loans,2026-08-31,0,2026-09-03
-2216,TOTAL LIABILITIES,2026-08-31,347895547442,2026-09-03
-2217,Net Asset Value ( = I.10 - II.4),2026-08-31,6019866634140,2026-09-03
-2218,Total Outstanding Fund Certificates,2026-08-31,62226723.37,2026-09-03
-2219,Net Asset Value per Fund Certificate,2026-08-31,96740.85,2026-09-03
-2220,Receivables from rental of investment property (not applicable),2026-08-31,0,2026-09-03
-2221,Real Estate Proceeds Receivables (not applicale),2026-08-31,0,2026-09-03
-2222,Real Estate Trading Payables (not applicable),2026-08-31,0,2026-09-03
+2200,ASSETS,2026-08-31,,2026-10-01
+2201,Cash and Cash Equivalents,2026-08-31,380255041907,2026-10-01
+2202,Cash,2026-08-31,,2026-10-01
+2203,Cash at bank,2026-08-31,380255041907,2026-10-01
+2203.1,Cash at bank for Fund's subscription,2026-08-31,7793880875,2026-10-01
+2203.2,Cash at bank for Fund's dividend payment and redemption,2026-08-31,191043998,2026-10-01
+2203.3,Cash at bank for Fund's operation,2026-08-31,372270117034,2026-10-01
+2203.4,Margin account for trading derivatives,2026-08-31,0,2026-10-01
+2203.5,"Cash, cash equivalents",2026-08-31,0,2026-10-01
+2205,Investments,2026-08-31,5796500899250,2026-10-01
+2205.1,"Listed Shares, fund certificates",2026-08-31,5735361951750,2026-10-01
+2205.2,"Unlisted Shares, fund certifictes",2026-08-31,0,2026-10-01
+2205.3,Bonds,2026-08-31,53382400000,2026-10-01
+2205.4,Money market instruments,2026-08-31,0,2026-10-01
+2205.5,Deposits with term over three (03) months,2026-08-31,0,2026-10-01
+2205.6,Investment - Rights,2026-08-31,7756547500,2026-10-01
+2205.7,Index future contracts,2026-08-31,0,2026-10-01
+2205.8,Other investments,2026-08-31,0,2026-10-01
+2205.9,Reverse repo contracts,2026-08-31,0,2026-10-01
+2206,"Dividend, Coupon receivables",2026-08-31,7000031425,2026-10-01
+2206.1,Dividend receivables,2026-08-31,6005510000,2026-10-01
+2206.2,Coupon receivables,2026-08-31,994521425,2026-10-01
+2207,Interest receivables,2026-08-31,0,2026-10-01
+2207.1,Interest receivable from bank deposits,2026-08-31,0,2026-10-01
+2207.2,Interest receivable from Money market instruments,2026-08-31,0,2026-10-01
+2207.3,Interest receivable from reverse repo contracts,2026-08-31,0,2026-10-01
+2208,Securities Trading Receivables,2026-08-31,184872609000,2026-10-01
+2210,Other Receivables,2026-08-31,-866400000,2026-10-01
+2210.1,Impairment of devaluation of pledged assets,2026-08-31,0,2026-10-01
+2210.2,Provision for doubtful debt,2026-08-31,-866400000,2026-10-01
+2210.3,Other Receivables,2026-08-31,0,2026-10-01
+2211,Other Assets,2026-08-31,0,2026-10-01
+2212,TOTAL ASSETS,2026-08-31,6367762181582,2026-10-01
+2213,LIABILITIES,2026-08-31,,2026-10-01
+2214,Securities Trading Payables,2026-08-31,323717418000,2026-10-01
+2215,Other Payables,2026-08-31,24178129442,2026-10-01
+2215.1,Payables to investors,2026-08-31,12170462283,2026-10-01
+2215.1.1,Subscription Pending allotment,2026-08-31,7793880875,2026-10-01
+2215.1.2,Payables to investors for investment bought on behalf,2026-08-31,0,2026-10-01
+2215.1.3,Payables to investors for collected dividend,2026-08-31,0,2026-10-01
+2215.1.4,Redemption payable to investors,2026-08-31,4376581408,2026-10-01
+2215.2,Tax payables and obligations to the State Budget,2026-08-31,50242666,2026-10-01
+2215.3,Subscription and Redemption fee payable to distributors and Fund Management Company,2026-08-31,694080927,2026-10-01
+2215.4,Income payable to investors,2026-08-31,39925000,2026-10-01
+2215.5,Remuneration Payable to Fund's Board of Representatives,2026-08-31,19989041,2026-10-01
+2215.6,Management fee payable,2026-08-31,9682917808,2026-10-01
+2215.7,Fund Administration fee payable,2026-08-31,136553969,2026-10-01
+2215.8,Supervisory service fee payable,2026-08-31,218486349,2026-10-01
+2215.9,Transaction fee,2026-08-31,533725547,2026-10-01
+2215.9.1,Brokerage fee payable,2026-08-31,533725547,2026-10-01
+2215.9.2,Clearing Settlement fee payable,2026-08-31,0,2026-10-01
+2215.10,Accrued expense for Custodian fee,2026-08-31,291023952,2026-10-01
+2215.10.1,Custodian service - Safe Custody Fee,2026-08-31,198623952,2026-10-01
+2215.10.2,Custodian service - Transaction fee,2026-08-31,81400000,2026-10-01
+2215.10.3,"Custodian service -  Depository fee, Position and Margin management fee paid to VSDC",2026-08-31,11000000,2026-10-01
+2215.11,Audit fee payable,2026-08-31,36012560,2026-10-01
+2215.12,General meeting expense payable,2026-08-31,102333223,2026-10-01
+2215.13,Annual report fee payable,2026-08-31,0,2026-10-01
+2215.14,Transfer Agency fee payable,2026-08-31,13200000,2026-10-01
+2215.15,Service fee payable to HOSE for calculating iNAV,2026-08-31,0,2026-10-01
+2215.16,Authorising index service fee payable to HOSE,2026-08-31,0,2026-10-01
+2215.17,Other payables,2026-08-31,189176117,2026-10-01
+2215.17.1,Price feed fee payable,2026-08-31,0,2026-10-01
+2215.17.2,"Accrued expense for Fund's Board of Representatives travelling, meeting",2026-08-31,0,2026-10-01
+2215.17.3,Accrued expense for Annual Management Fee pay to SSC,2026-08-31,4993151,2026-10-01
+2215.17.4,Other payables,2026-08-31,184182966,2026-10-01
+2215.18,Short-term loans - Repo contracts,2026-08-31,0,2026-10-01
+2215.18.1,Principal of repo contracts,2026-08-31,0,2026-10-01
+2215.18.2,Accrued Interest Expense,2026-08-31,0,2026-10-01
+2215.18.3,Principal of Short-term loans,2026-08-31,0,2026-10-01
+2216,TOTAL LIABILITIES,2026-08-31,347895547442,2026-10-01
+2217,Net Asset Value ( = I.10 - II.4),2026-08-31,6019866634140,2026-10-01
+2218,Total Outstanding Fund Certificates,2026-08-31,62226723.37,2026-10-01
+2219,Net Asset Value per Fund Certificate,2026-08-31,96740.85,2026-10-01
+2220,Receivables from rental of investment property (not applicable),2026-08-31,0,2026-10-01
+2221,Real Estate Proceeds Receivables (not applicale),2026-08-31,0,2026-10-01
+2222,Real Estate Trading Payables (not applicable),2026-08-31,0,2026-10-01
+2200,ASSETS,2026-09-30,,2026-11-02
+2201,Cash and Cash Equivalents,2026-09-30,519641364857,2026-11-02
+2202,Cash,2026-09-30,,2026-11-02
+2203,Cash at bank,2026-09-30,519641364857,2026-11-02
+2203.1,Cash at bank for Fund's subscription,2026-09-30,6037703332,2026-11-02
+2203.2,Cash at bank for Fund's dividend payment and redemption,2026-09-30,1380016375,2026-11-02
+2203.3,Cash at bank for Fund's operation,2026-09-30,512223645150,2026-11-02
+2203.4,Margin account for trading derivatives,2026-09-30,0,2026-11-02
+2203.5,"Cash, cash equivalents",2026-09-30,0,2026-11-02
+2205,Investments,2026-09-30,5355836793758,2026-11-02
+2205.1,"Listed Shares, fund certificates",2026-09-30,5058536086950,2026-11-02
+2205.2,"Unlisted Shares, fund certifictes",2026-09-30,0,2026-11-02
+2205.3,Bonds,2026-09-30,132956860297,2026-11-02
+2205.4,Money market instruments,2026-09-30,164343846511,2026-11-02
+2205.5,Deposits with term over three (03) months,2026-09-30,0,2026-11-02
+2205.6,Investment - Rights,2026-09-30,0,2026-11-02
+2205.7,Index future contracts,2026-09-30,0,2026-11-02
+2205.8,Other investments,2026-09-30,0,2026-11-02
+2205.9,Reverse repo contracts,2026-09-30,0,2026-11-02
+2206,"Dividend, Coupon receivables",2026-09-30,4982652027,2026-11-02
+2206.1,Dividend receivables,2026-09-30,3280270000,2026-11-02
+2206.2,Coupon receivables,2026-09-30,1702382027,2026-11-02
+2207,Interest receivables,2026-09-30,3797974764,2026-11-02
+2207.1,Interest receivable from bank deposits,2026-09-30,0,2026-11-02
+2207.2,Interest receivable from Money market instruments,2026-09-30,3797974764,2026-11-02
+2207.3,Interest receivable from reverse repo contracts,2026-09-30,0,2026-11-02
+2208,Securities Trading Receivables,2026-09-30,260461835000,2026-11-02
+2210,Other Receivables,2026-09-30,-866400000,2026-11-02
+2210.1,Impairment of devaluation of pledged assets,2026-09-30,0,2026-11-02
+2210.2,Provision for doubtful debt,2026-09-30,-866400000,2026-11-02
+2210.3,Other Receivables,2026-09-30,0,2026-11-02
+2211,Other Assets,2026-09-30,0,2026-11-02
+2212,TOTAL ASSETS,2026-09-30,6143854220406,2026-11-02
+2213,LIABILITIES,2026-09-30,,2026-11-02
+2214,Securities Trading Payables,2026-09-30,265811201000,2026-11-02
+2215,Other Payables,2026-09-30,40645759912,2026-11-02
+2215.1,Payables to investors,2026-09-30,28419841157,2026-11-02
+2215.1.1,Subscription Pending allotment,2026-09-30,6037703332,2026-11-02
+2215.1.2,Payables to investors for investment bought on behalf,2026-09-30,0,2026-11-02
+2215.1.3,Payables to investors for collected dividend,2026-09-30,0,2026-11-02
+2215.1.4,Redemption payable to investors,2026-09-30,22382137825,2026-11-02
+2215.2,Tax payables and obligations to the State Budget,2026-09-30,89320094,2026-11-02
+2215.3,Subscription and Redemption fee payable to distributors and Fund Management Company,2026-09-30,1051709936,2026-11-02
+2215.4,Income payable to investors,2026-09-30,39925000,2026-11-02
+2215.5,Remuneration Payable to Fund's Board of Representatives,2026-09-30,20975342,2026-11-02
+2215.6,Management fee payable,2026-09-30,9471536498,2026-11-02
+2215.7,Fund Administration fee payable,2026-09-30,133572951,2026-11-02
+2215.8,Supervisory service fee payable,2026-09-30,213716721,2026-11-02
+2215.9,Transaction fee,2026-09-30,551408556,2026-11-02
+2215.9.1,Brokerage fee payable,2026-09-30,551408556,2026-11-02
+2215.9.2,Clearing Settlement fee payable,2026-09-30,0,2026-11-02
+2215.10,Accrued expense for Custodian fee,2026-09-30,293787928,2026-11-02
+2215.10.1,Custodian service - Safe Custody Fee,2026-09-30,194287928,2026-11-02
+2215.10.2,Custodian service - Transaction fee,2026-09-30,88500000,2026-11-02
+2215.10.3,"Custodian service -  Depository fee, Position and Margin management fee paid to VSDC",2026-09-30,11000000,2026-11-02
+2215.11,Audit fee payable,2026-09-30,54973406,2026-11-02
+2215.12,General meeting expense payable,2026-09-30,101999768,2026-11-02
+2215.13,Annual report fee payable,2026-09-30,0,2026-11-02
+2215.14,Transfer Agency fee payable,2026-09-30,13200000,2026-11-02
+2215.15,Service fee payable to HOSE for calculating iNAV,2026-09-30,0,2026-11-02
+2215.16,Authorising index service fee payable to HOSE,2026-09-30,0,2026-11-02
+2215.17,Other payables,2026-09-30,189792555,2026-11-02
+2215.17.1,Price feed fee payable,2026-09-30,0,2026-11-02
+2215.17.2,"Accrued expense for Fund's Board of Representatives travelling, meeting",2026-09-30,0,2026-11-02
+2215.17.3,Accrued expense for Annual Management Fee pay to SSC,2026-09-30,5609589,2026-11-02
+2215.17.4,Other payables,2026-09-30,184182966,2026-11-02
+2215.18,Short-term loans - Repo contracts,2026-09-30,0,2026-11-02
+2215.18.1,Principal of repo contracts,2026-09-30,0,2026-11-02
+2215.18.2,Accrued Interest Expense,2026-09-30,0,2026-11-02
+2215.18.3,Principal of Short-term loans,2026-09-30,0,2026-11-02
+2216,TOTAL LIABILITIES,2026-09-30,306456960912,2026-11-02
+2217,Net Asset Value ( = I.10 - II.4),2026-09-30,5837397259494,2026-11-02
+2218,Total Outstanding Fund Certificates,2026-09-30,62147101.41,2026-11-02
+2219,Net Asset Value per Fund Certificate,2026-09-30,93928.71,2026-11-02
+2220,Receivables from rental of investment property (not applicable),2026-09-30,0,2026-11-02
+2221,Real Estate Proceeds Receivables (not applicale),2026-09-30,0,2026-11-02
+2222,Real Estate Trading Payables (not applicable),2026-09-30,0,2026-11-02
+2200,ASSETS,2026-10-31,,2026-12-01
+2201,Cash and Cash Equivalents,2026-10-31,269696425364,2026-12-01
+2202,Cash,2026-10-31,,2026-12-01
+2203,Cash at bank,2026-10-31,269696425364,2026-12-01
+2203.1,Cash at bank for Fund's subscription,2026-10-31,5911828725,2026-12-01
+2203.2,Cash at bank for Fund's dividend payment and redemption,2026-10-31,344869826,2026-12-01
+2203.3,Cash at bank for Fund's operation,2026-10-31,263439726813,2026-12-01
+2203.4,Margin account for trading derivatives,2026-10-31,0,2026-12-01
+2203.5,"Cash, cash equivalents",2026-10-31,0,2026-12-01
+2205,Investments,2026-10-31,5408185252398,2026-12-01
+2205.1,"Listed Shares, fund certificates",2026-10-31,5159878355350,2026-12-01
+2205.2,"Unlisted Shares, fund certifictes",2026-10-31,0,2026-12-01
+2205.3,Bonds,2026-10-31,60421863954,2026-12-01
+2205.4,Money market instruments,2026-10-31,187885033094,2026-12-01
+2205.5,Deposits with term over three (03) months,2026-10-31,0,2026-12-01
+2205.6,Investment - Rights,2026-10-31,0,2026-12-01
+2205.7,Index future contracts,2026-10-31,0,2026-12-01
+2205.8,Other investments,2026-10-31,0,2026-12-01
+2205.9,Reverse repo contracts,2026-10-31,0,2026-12-01
+2206,"Dividend, Coupon receivables",2026-10-31,4255686658,2026-12-01
+2206.1,Dividend receivables,2026-10-31,3714550000,2026-12-01
+2206.2,Coupon receivables,2026-10-31,541136658,2026-12-01
+2207,Interest receivables,2026-10-31,8661369863,2026-12-01
+2207.1,Interest receivable from bank deposits,2026-10-31,0,2026-12-01
+2207.2,Interest receivable from Money market instruments,2026-10-31,8661369863,2026-12-01
+2207.3,Interest receivable from reverse repo contracts,2026-10-31,0,2026-12-01
+2208,Securities Trading Receivables,2026-10-31,213273040050,2026-12-01
+2210,Other Receivables,2026-10-31,-866400000,2026-12-01
+2210.1,Impairment of devaluation of pledged assets,2026-10-31,0,2026-12-01
+2210.2,Provision for doubtful debt,2026-10-31,-866400000,2026-12-01
+2210.3,Other Receivables,2026-10-31,0,2026-12-01
+2211,Other Assets,2026-10-31,0,2026-12-01
+2212,TOTAL ASSETS,2026-10-31,5903205374333,2026-12-01
+2213,LIABILITIES,2026-10-31,,2026-12-01
+2214,Securities Trading Payables,2026-10-31,159802815000,2026-12-01
+2215,Other Payables,2026-10-31,32835494970,2026-12-01
+2215.1,Payables to investors,2026-10-31,20527461101,2026-12-01
+2215.1.1,Subscription Pending allotment,2026-10-31,5911828725,2026-12-01
+2215.1.2,Payables to investors for investment bought on behalf,2026-10-31,0,2026-12-01
+2215.1.3,Payables to investors for collected dividend,2026-10-31,0,2026-12-01
+2215.1.4,Redemption payable to investors,2026-10-31,14615632376,2026-12-01
+2215.2,Tax payables and obligations to the State Budget,2026-10-31,100987554,2026-12-01
+2215.3,Subscription and Redemption fee payable to distributors and Fund Management Company,2026-10-31,1144701531,2026-12-01
+2215.4,Income payable to investors,2026-10-31,39925000,2026-12-01
+2215.5,Remuneration Payable to Fund's Board of Representatives,2026-10-31,21994521,2026-12-01
+2215.6,Management fee payable,2026-10-31,9565784635,2026-12-01
+2215.7,Fund Administration fee payable,2026-10-31,134902089,2026-12-01
+2215.8,Supervisory service fee payable,2026-10-31,215843347,2026-12-01
+2215.9,Transaction fee,2026-10-31,398211375,2026-12-01
+2215.9.1,Brokerage fee payable,2026-10-31,398211375,2026-12-01
+2215.9.2,Clearing Settlement fee payable,2026-10-31,0,2026-12-01
+2215.10,Accrued expense for Custodian fee,2026-10-31,300921222,2026-12-01
+2215.10.1,Custodian service - Safe Custody Fee,2026-10-31,196221222,2026-12-01
+2215.10.2,Custodian service - Transaction fee,2026-10-31,93700000,2026-12-01
+2215.10.3,"Custodian service -  Depository fee, Position and Margin management fee paid to VSDC",2026-10-31,11000000,2026-12-01
+2215.11,Audit fee payable,2026-10-31,74566280,2026-12-01
+2215.12,General meeting expense payable,2026-10-31,106566774,2026-12-01
+2215.13,Annual report fee payable,2026-10-31,0,2026-12-01
+2215.14,Transfer Agency fee payable,2026-10-31,13200000,2026-12-01
+2215.15,Service fee payable to HOSE for calculating iNAV,2026-10-31,0,2026-12-01
+2215.16,Authorising index service fee payable to HOSE,2026-10-31,0,2026-12-01
+2215.17,Other payables,2026-10-31,190429541,2026-12-01
+2215.17.1,Price feed fee payable,2026-10-31,0,2026-12-01
+2215.17.2,"Accrued expense for Fund's Board of Representatives travelling, meeting",2026-10-31,0,2026-12-01
+2215.17.3,Accrued expense for Annual Management Fee pay to SSC,2026-10-31,6246575,2026-12-01
+2215.17.4,Other payables,2026-10-31,184182966,2026-12-01
+2215.18,Short-term loans - Repo contracts,2026-10-31,0,2026-12-01
+2215.18.1,Principal of repo contracts,2026-10-31,0,2026-12-01
+2215.18.2,Accrued Interest Expense,2026-10-31,0,2026-12-01
+2215.18.3,Principal of Short-term loans,2026-10-31,0,2026-12-01
+2216,TOTAL LIABILITIES,2026-10-31,192638309970,2026-12-01
+2217,Net Asset Value ( = I.10 - II.4),2026-10-31,5710567064363,2026-12-01
+2218,Total Outstanding Fund Certificates,2026-10-31,61909720.21,2026-12-01
+2219,Net Asset Value per Fund Certificate,2026-10-31,92240.23,2026-12-01
+2220,Receivables from rental of investment property (not applicable),2026-10-31,0,2026-12-01
+2221,Real Estate Proceeds Receivables (not applicale),2026-10-31,0,2026-12-01
+2222,Real Estate Trading Payables (not applicable),2026-10-31,0,2026-12-01
+2200,ASSETS,2026-11-30,,2026-12-01
+2201,Cash and Cash Equivalents,2026-11-30,533341277128,2026-12-01
+2202,Cash,2026-11-30,,2026-12-01
+2203,Cash at bank,2026-11-30,533341277128,2026-12-01
+2203.1,Cash at bank for Fund's subscription,2026-11-30,11172121886,2026-12-01
+2203.2,Cash at bank for Fund's dividend payment and redemption,2026-11-30,206124196,2026-12-01
+2203.3,Cash at bank for Fund's operation,2026-11-30,521963031046,2026-12-01
+2203.4,Margin account for trading derivatives,2026-11-30,0,2026-12-01
+2203.5,"Cash, cash equivalents",2026-11-30,0,2026-12-01
+2205,Investments,2026-11-30,4950370343372,2026-12-01
+2205.1,"Listed Shares, fund certificates",2026-11-30,4610503719800,2026-12-01
+2205.2,"Unlisted Shares, fund certifictes",2026-11-30,0,2026-12-01
+2205.3,Bonds,2026-11-30,172014470462,2026-12-01
+2205.4,Money market instruments,2026-11-30,167852153110,2026-12-01
+2205.5,Deposits with term over three (03) months,2026-11-30,0,2026-12-01
+2205.6,Investment - Rights,2026-11-30,0,2026-12-01
+2205.7,Index future contracts,2026-11-30,0,2026-12-01
+2205.8,Other investments,2026-11-30,0,2026-12-01
+2205.9,Reverse repo contracts,2026-11-30,0,2026-12-01
+2206,"Dividend, Coupon receivables",2026-11-30,7838462094,2026-12-01
+2206.1,Dividend receivables,2026-11-30,4405601600,2026-12-01
+2206.2,Coupon receivables,2026-11-30,3432860494,2026-12-01
+2207,Interest receivables,2026-11-30,7698904109,2026-12-01
+2207.1,Interest receivable from bank deposits,2026-11-30,0,2026-12-01
+2207.2,Interest receivable from Money market instruments,2026-11-30,7698904109,2026-12-01
+2207.3,Interest receivable from reverse repo contracts,2026-11-30,0,2026-12-01
+2208,Securities Trading Receivables,2026-11-30,137617804000,2026-12-01
+2210,Other Receivables,2026-11-30,-866400000,2026-12-01
+2210.1,Impairment of devaluation of pledged assets,2026-11-30,0,2026-12-01
+2210.2,Provision for doubtful debt,2026-11-30,-866400000,2026-12-01
+2210.3,Other Receivables,2026-11-30,0,2026-12-01
+2211,Other Assets,2026-11-30,0,2026-12-01
+2212,TOTAL ASSETS,2026-11-30,5636000390703,2026-12-01
+2213,LIABILITIES,2026-11-30,,2026-12-01
+2214,Securities Trading Payables,2026-11-30,214506301000,2026-12-01
+2215,Other Payables,2026-11-30,28272215446,2026-12-01
+2215.1,Payables to investors,2026-11-30,16893030783,2026-12-01
+2215.1.1,Subscription Pending allotment,2026-11-30,11172121886,2026-12-01
+2215.1.2,Payables to investors for investment bought on behalf,2026-11-30,0,2026-12-01
+2215.1.3,Payables to investors for collected dividend,2026-11-30,0,2026-12-01
+2215.1.4,Redemption payable to investors,2026-11-30,5720908897,2026-12-01
+2215.2,Tax payables and obligations to the State Budget,2026-11-30,83864911,2026-12-01
+2215.3,Subscription and Redemption fee payable to distributors and Fund Management Company,2026-11-30,895508603,2026-12-01
+2215.4,Income payable to investors,2026-11-30,39925000,2026-12-01
+2215.5,Remuneration Payable to Fund's Board of Representatives,2026-11-30,18710854,2026-12-01
+2215.6,Management fee payable,2026-11-30,8944954355,2026-12-01
+2215.7,Fund Administration fee payable,2026-11-30,126146793,2026-12-01
+2215.8,Supervisory service fee payable,2026-11-30,201834869,2026-12-01
+2215.9,Transaction fee,2026-11-30,377259625,2026-12-01
+2215.9.1,Brokerage fee payable,2026-11-30,377259625,2026-12-01
+2215.9.2,Clearing Settlement fee payable,2026-11-30,0,2026-12-01
+2215.10,Accrued expense for Custodian fee,2026-11-30,285286242,2026-12-01
+2215.10.1,Custodian service - Safe Custody Fee,2026-11-30,183486242,2026-12-01
+2215.10.2,Custodian service - Transaction fee,2026-11-30,90800000,2026-12-01
+2215.10.3,"Custodian service -  Depository fee, Position and Margin management fee paid to VSDC",2026-11-30,11000000,2026-12-01
+2215.11,Audit fee payable,2026-11-30,93527126,2026-12-01
+2215.12,General meeting expense payable,2026-11-30,114783319,2026-12-01
+2215.13,Annual report fee payable,2026-11-30,0,2026-12-01
+2215.14,Transfer Agency fee payable,2026-11-30,13200000,2026-12-01
+2215.15,Service fee payable to HOSE for calculating iNAV,2026-11-30,0,2026-12-01
+2215.16,Authorising index service fee payable to HOSE,2026-11-30,0,2026-12-01
+2215.17,Other payables,2026-11-30,184182966,2026-12-01
+2215.17.1,Price feed fee payable,2026-11-30,0,2026-12-01
+2215.17.2,"Accrued expense for Fund's Board of Representatives travelling, meeting",2026-11-30,0,2026-12-01
+2215.17.3,Accrued expense for Annual Management Fee pay to SSC,2026-11-30,0,2026-12-01
+2215.17.4,Other payables,2026-11-30,184182966,2026-12-01
+2215.18,Short-term loans - Repo contracts,2026-11-30,0,2026-12-01
+2215.18.1,Principal of repo contracts,2026-11-30,0,2026-12-01
+2215.18.2,Accrued Interest Expense,2026-11-30,0,2026-12-01
+2215.18.3,Principal of Short-term loans,2026-11-30,0,2026-12-01
+2216,TOTAL LIABILITIES,2026-11-30,242778516446,2026-12-01
+2217,Net Asset Value ( = I.10 - II.4),2026-11-30,5393221874257,2026-12-01
+2218,Total Outstanding Fund Certificates,2026-11-30,61738400.61,2026-12-01
+2219,Net Asset Value per Fund Certificate,2026-11-30,87356.03,2026-12-01
+2220,Receivables from rental of investment property (not applicable),2026-11-30,0,2026-12-01
+2221,Real Estate Proceeds Receivables (not applicale),2026-11-30,0,2026-12-01
+2222,Real Estate Trading Payables (not applicable),2026-11-30,0,2026-12-01

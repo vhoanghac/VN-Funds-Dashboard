@@ -2689,34 +2689,124 @@ code,line_item,period_end,measure,value,asOf
 22781,Number of Fund Certificates redeemed during the period,2026-07-31,month,-1045212.25,2026-09-03
 22782,Net redemption amount during the period (based on par value),2026-07-31,month,-10452122500,2026-09-03
 22841,Number of investors of the Fund at the end of the period,2026-07-31,month,74212,2026-09-03
-2264,INVESTMENT PERFORMANCE INDICATORS,2026-08-31,month,,2026-09-03
-2265,Management fee paid to the fund management company/Average NAV (%),2026-08-31,month,0.0195022452853539,2026-09-03
-2266,Custody and supervising fees paid to the Supervisory Bank/Average NAV (%),2026-08-31,month,0.000990347650324413,2026-09-03
-2267,Auditing fee paid to auditing organizations (if any)/Average NAV (%),2026-08-31,month,3.94617657786313e-05,2026-09-03
-2268,"Legal consultancy, price quotation and other appropriate service fees; remunerations paid to the Board of Representatives/Average NAV (%)",2026-08-31,month,3.81504053866912e-06,2026-09-03
-2269,Expense/Average NAV (%),2026-08-31,month,0.0209464453405929,2026-09-03
-2270,Portfolio turnover rate (%),2026-08-31,month,6.60649285013411,2026-09-03
-2272,OTHER INDICATORS,2026-08-31,month,,2026-09-03
-2273,Fund scale at the beginning of the period (based on par value of fund certificate),2026-08-31,month,615633547100,2026-09-03
-2274,Total value of outstanding Fund Certificate at the beginning of period,2026-08-31,month,615633547100,2026-09-03
-2275,Total number of outstanding Fund Certificate at the beginning of period,2026-08-31,month,61563354.71,2026-09-03
-2276,Change of Fund scale during the period (based on par value of fund certificate),2026-08-31,month,6633686600,2026-09-03
-2277,Number of Fund Certificates subscribed during the period,2026-08-31,month,1254095.97,2026-09-03
-2278,Net subscription amount during the period (based on par value),2026-08-31,month,12540959700,2026-09-03
-2279,Fund scale at the end of the period (based on par value),2026-08-31,month,622267233700,2026-09-03
-2280,Total value of outstanding Fund Certificate at the end of the period (based on par value),2026-08-31,month,622267233700,2026-09-03
-2281,Total number of outstanding Fund Certificate at the end of the period,2026-08-31,month,62226723.37,2026-09-03
-2282,Fund Management Company and related parties' ownership ratio at the end of the period,2026-08-31,month,0.0149766635,2026-09-03
-2283,Top 10 investors' ownership ratio at the end of the period,2026-08-31,month,0.0848,2026-09-03
-2284,Foreign investors' ownership ratio at the end of the period,2026-08-31,month,0.0891,2026-09-03
-2285,Net asset value per Fund Certificate at the end of period,2026-08-31,month,96740.85,2026-09-03
-2286,Fee paid to Real Estate management organisation/ Average NAV (%) (not applicable),2026-08-31,month,,2026-09-03
+2264,INVESTMENT PERFORMANCE INDICATORS,2026-08-31,month,,2026-10-01
+2265,Management fee paid to the fund management company/Average NAV (%),2026-08-31,month,0.0195022452853539,2026-10-01
+2266,Custody and supervising fees paid to the Supervisory Bank/Average NAV (%),2026-08-31,month,0.000990347650324413,2026-10-01
+2267,Auditing fee paid to auditing organizations (if any)/Average NAV (%),2026-08-31,month,3.94617657786313e-05,2026-10-01
+2268,"Legal consultancy, price quotation and other appropriate service fees; remunerations paid to the Board of Representatives/Average NAV (%)",2026-08-31,month,3.81504053866912e-06,2026-10-01
+2269,Expense/Average NAV (%),2026-08-31,month,0.0209464453405929,2026-10-01
+2270,Portfolio turnover rate (%),2026-08-31,month,6.60649285013411,2026-10-01
+2272,OTHER INDICATORS,2026-08-31,month,,2026-10-01
+2273,Fund scale at the beginning of the period (based on par value of fund certificate),2026-08-31,month,615633547100,2026-10-01
+2274,Total value of outstanding Fund Certificate at the beginning of period,2026-08-31,month,615633547100,2026-10-01
+2275,Total number of outstanding Fund Certificate at the beginning of period,2026-08-31,month,61563354.71,2026-10-01
+2276,Change of Fund scale during the period (based on par value of fund certificate),2026-08-31,month,6633686600,2026-10-01
+2277,Number of Fund Certificates subscribed during the period,2026-08-31,month,1254095.97,2026-10-01
+2278,Net subscription amount during the period (based on par value),2026-08-31,month,12540959700,2026-10-01
+2279,Fund scale at the end of the period (based on par value),2026-08-31,month,622267233700,2026-10-01
+2280,Total value of outstanding Fund Certificate at the end of the period (based on par value),2026-08-31,month,622267233700,2026-10-01
+2281,Total number of outstanding Fund Certificate at the end of the period,2026-08-31,month,62226723.37,2026-10-01
+2282,Fund Management Company and related parties' ownership ratio at the end of the period,2026-08-31,month,0.0149766635,2026-10-01
+2283,Top 10 investors' ownership ratio at the end of the period,2026-08-31,month,0.0848,2026-10-01
+2284,Foreign investors' ownership ratio at the end of the period,2026-08-31,month,0.0891,2026-10-01
+2285,Net asset value per Fund Certificate at the end of period,2026-08-31,month,96740.85,2026-10-01
+2286,Fee paid to Real Estate management organisation/ Average NAV (%) (not applicable),2026-08-31,month,,2026-10-01
 2287,Fee paid to Real Estate valuation service provider/ Average NAV (%) (not applicable),2026-08-31,month,,2026-09-03
-2287,"Income (including interest income, dividend, coupon income and unrealised gain)/ Average NAV (%) (not applicable)",2026-08-31,month,,2026-09-03
-2288,Market price per fund certificates at the end of period (not applicable),2026-08-31,month,,2026-09-03
-22661,"Fund admin fee, and other fees paid to relating services providers by the fund management company/Average NAV (%)",2026-08-31,month,0.000376586223798187,2026-09-03
-22761,Change of Number of Fund Certificates during the period,2026-08-31,month,663368.66,2026-09-03
-22762,Change in capital amount during the period (based on par value),2026-08-31,month,6633686600,2026-09-03
-22781,Number of Fund Certificates redeemed during the period,2026-08-31,month,-590727.31,2026-09-03
-22782,Net redemption amount during the period (based on par value),2026-08-31,month,-5907273100,2026-09-03
-22841,Number of investors of the Fund at the end of the period,2026-08-31,month,74825,2026-09-03
+2287,"Income (including interest income, dividend, coupon income and unrealised gain)/ Average NAV (%) (not applicable)",2026-08-31,month,,2026-10-01
+2288,Market price per fund certificates at the end of period (not applicable),2026-08-31,month,,2026-10-01
+22661,"Fund admin fee, and other fees paid to relating services providers by the fund management company/Average NAV (%)",2026-08-31,month,0.000376586223798187,2026-10-01
+22761,Change of Number of Fund Certificates during the period,2026-08-31,month,663368.66,2026-10-01
+22762,Change in capital amount during the period (based on par value),2026-08-31,month,6633686600,2026-10-01
+22781,Number of Fund Certificates redeemed during the period,2026-08-31,month,-590727.31,2026-10-01
+22782,Net redemption amount during the period (based on par value),2026-08-31,month,-5907273100,2026-10-01
+22841,Number of investors of the Fund at the end of the period,2026-08-31,month,74825,2026-10-01
+2264,INVESTMENT PERFORMANCE INDICATORS,2026-09-30,month,,2026-11-02
+2265,Management fee paid to the fund management company/Average NAV (%),2026-09-30,month,0.0195020570693596,2026-11-02
+2266,Custody and supervising fees paid to the Supervisory Bank/Average NAV (%),2026-09-30,month,0.00101613458712053,2026-11-02
+2267,Auditing fee paid to auditing organizations (if any)/Average NAV (%),2026-09-30,month,3.9040709060607e-05,2026-11-02
+2268,"Legal consultancy, price quotation and other appropriate service fees; remunerations paid to the Board of Representatives/Average NAV (%)",2026-09-30,month,2.67390178220144e-05,2026-11-02
+2269,Expense/Average NAV (%),2026-09-30,month,0.0210048562944416,2026-11-02
+2270,Portfolio turnover rate (%),2026-09-30,month,6.48482797475617,2026-11-02
+2272,OTHER INDICATORS,2026-09-30,month,,2026-11-02
+2273,Fund scale at the beginning of the period (based on par value of fund certificate),2026-09-30,month,622267233700,2026-11-02
+2274,Total value of outstanding Fund Certificate at the beginning of period,2026-09-30,month,622267233700,2026-11-02
+2275,Total number of outstanding Fund Certificate at the beginning of period,2026-09-30,month,62226723.37,2026-11-02
+2276,Change of Fund scale during the period (based on par value of fund certificate),2026-09-30,month,-796219600,2026-11-02
+2277,Number of Fund Certificates subscribed during the period,2026-09-30,month,955699.28,2026-11-02
+2278,Net subscription amount during the period (based on par value),2026-09-30,month,9556992800,2026-11-02
+2279,Fund scale at the end of the period (based on par value),2026-09-30,month,621471014100,2026-11-02
+2280,Total value of outstanding Fund Certificate at the end of the period (based on par value),2026-09-30,month,621471014100,2026-11-02
+2281,Total number of outstanding Fund Certificate at the end of the period,2026-09-30,month,62147101.41,2026-11-02
+2282,Fund Management Company and related parties' ownership ratio at the end of the period,2026-09-30,month,0.0149942423,2026-11-02
+2283,Top 10 investors' ownership ratio at the end of the period,2026-09-30,month,0.0849,2026-11-02
+2284,Foreign investors' ownership ratio at the end of the period,2026-09-30,month,0.0884,2026-11-02
+2285,Net asset value per Fund Certificate at the end of period,2026-09-30,month,93928.71,2026-11-02
+2286,Fee paid to Real Estate management organisation/ Average NAV (%) (not applicable),2026-09-30,month,,2026-11-02
+2287,"Income (including interest income, dividend, coupon income and unrealised gain)/ Average NAV (%) (not applicable)",2026-09-30,month,,2026-11-02
+2288,Market price per fund certificates at the end of period (not applicable),2026-09-30,month,,2026-11-02
+22661,"Fund admin fee, and other fees paid to relating services providers by the fund management company/Average NAV (%)",2026-09-30,month,0.000384820641176704,2026-11-02
+22761,Change of Number of Fund Certificates during the period,2026-09-30,month,-79621.96,2026-11-02
+22762,Change in capital amount during the period (based on par value),2026-09-30,month,-796219600,2026-11-02
+22781,Number of Fund Certificates redeemed during the period,2026-09-30,month,-1035321.24,2026-11-02
+22782,Net redemption amount during the period (based on par value),2026-09-30,month,-10353212400,2026-11-02
+22841,Number of investors of the Fund at the end of the period,2026-09-30,month,74621,2026-11-02
+2264,INVESTMENT PERFORMANCE INDICATORS,2026-10-31,month,,2026-12-01
+2265,Management fee paid to the fund management company/Average NAV (%),2026-10-31,month,0.0195020261330078,2026-12-01
+2266,Custody and supervising fees paid to the Supervisory Bank/Average NAV (%),2026-10-31,month,0.00101113649896467,2026-12-01
+2267,Auditing fee paid to auditing organizations (if any)/Average NAV (%),2026-10-31,month,3.99445268055347e-05,2026-12-01
+2268,"Legal consultancy, price quotation and other appropriate service fees; remunerations paid to the Board of Representatives/Average NAV (%)",2026-10-31,month,3.06200100180619e-05,2026-12-01
+2269,Expense/Average NAV (%),2026-10-31,month,0.0210056194399494,2026-12-01
+2270,Portfolio turnover rate (%),2026-10-31,month,6.36027034732584,2026-12-01
+2272,OTHER INDICATORS,2026-10-31,month,,2026-12-01
+2273,Fund scale at the beginning of the period (based on par value of fund certificate),2026-10-31,month,621471014100,2026-12-01
+2274,Total value of outstanding Fund Certificate at the beginning of period,2026-10-31,month,621471014100,2026-12-01
+2275,Total number of outstanding Fund Certificate at the beginning of period,2026-10-31,month,62147101.41,2026-12-01
+2276,Change of Fund scale during the period (based on par value of fund certificate),2026-10-31,month,-2373812000,2026-12-01
+2277,Number of Fund Certificates subscribed during the period,2026-10-31,month,1067779.66,2026-12-01
+2278,Net subscription amount during the period (based on par value),2026-10-31,month,10677796600,2026-12-01
+2279,Fund scale at the end of the period (based on par value),2026-10-31,month,619097202100,2026-12-01
+2280,Total value of outstanding Fund Certificate at the end of the period (based on par value),2026-10-31,month,619097202100,2026-12-01
+2281,Total number of outstanding Fund Certificate at the end of the period,2026-10-31,month,61909720.21,2026-12-01
+2282,Fund Management Company and related parties' ownership ratio at the end of the period,2026-10-31,month,0.0193764808,2026-12-01
+2283,Top 10 investors' ownership ratio at the end of the period,2026-10-31,month,0.0885,2026-12-01
+2284,Foreign investors' ownership ratio at the end of the period,2026-10-31,month,0.0909,2026-12-01
+2285,Net asset value per Fund Certificate at the end of period,2026-10-31,month,92240.23,2026-12-01
+2286,Fee paid to Real Estate management organisation/ Average NAV (%) (not applicable),2026-10-31,month,,2026-12-01
+2287,"Income (including interest income, dividend, coupon income and unrealised gain)/ Average NAV (%) (not applicable)",2026-10-31,month,,2026-12-01
+2288,Market price per fund certificates at the end of period (not applicable),2026-10-31,month,,2026-12-01
+22661,"Fund admin fee, and other fees paid to relating services providers by the fund management company/Average NAV (%)",2026-10-31,month,0.000383580475403386,2026-12-01
+22761,Change of Number of Fund Certificates during the period,2026-10-31,month,-237381.2,2026-12-01
+22762,Change in capital amount during the period (based on par value),2026-10-31,month,-2373812000,2026-12-01
+22781,Number of Fund Certificates redeemed during the period,2026-10-31,month,-1305160.86,2026-12-01
+22782,Net redemption amount during the period (based on par value),2026-10-31,month,-13051608600,2026-12-01
+22841,Number of investors of the Fund at the end of the period,2026-10-31,month,73974,2026-12-01
+2264,INVESTMENT PERFORMANCE INDICATORS,2026-11-30,month,,2026-12-01
+2265,Management fee paid to the fund management company/Average NAV (%),2026-11-30,month,0.0195020528806119,2026-12-01
+2266,Custody and supervising fees paid to the Supervisory Bank/Average NAV (%),2026-11-30,month,0.00102017538474926,2026-12-01
+2267,Auditing fee paid to auditing organizations (if any)/Average NAV (%),2026-11-30,month,4.13389947760262e-05,2026-12-01
+2268,"Legal consultancy, price quotation and other appropriate service fees; remunerations paid to the Board of Representatives/Average NAV (%)",2026-11-30,month,1.90036058703871e-05,2026-12-01
+2269,Expense/Average NAV (%),2026-11-30,month,0.0210099251266854,2026-12-01
+2270,Portfolio turnover rate (%),2026-11-30,month,6.21981748256047,2026-12-01
+2272,OTHER INDICATORS,2026-11-30,month,,2026-12-01
+2273,Fund scale at the beginning of the period (based on par value of fund certificate),2026-11-30,month,619097202100,2026-12-01
+2274,Total value of outstanding Fund Certificate at the beginning of period,2026-11-30,month,619097202100,2026-12-01
+2275,Total number of outstanding Fund Certificate at the beginning of period,2026-11-30,month,61909720.21,2026-12-01
+2276,Change of Fund scale during the period (based on par value of fund certificate),2026-11-30,month,-1713196000,2026-12-01
+2277,Number of Fund Certificates subscribed during the period,2026-11-30,month,864475.2,2026-12-01
+2278,Net subscription amount during the period (based on par value),2026-11-30,month,8644752000,2026-12-01
+2279,Fund scale at the end of the period (based on par value),2026-11-30,month,617384006100,2026-12-01
+2280,Total value of outstanding Fund Certificate at the end of the period (based on par value),2026-11-30,month,617384006100,2026-12-01
+2281,Total number of outstanding Fund Certificate at the end of the period,2026-11-30,month,61738400.61,2026-12-01
+2282,Fund Management Company and related parties' ownership ratio at the end of the period,2026-11-30,month,0.019430249,2026-12-01
+2283,Top 10 investors' ownership ratio at the end of the period,2026-11-30,month,0.0888,2026-12-01
+2284,Foreign investors' ownership ratio at the end of the period,2026-11-30,month,0.091,2026-12-01
+2285,Net asset value per Fund Certificate at the end of period,2026-11-30,month,87356.03,2026-12-01
+2286,Fee paid to Real Estate management organisation/ Average NAV (%) (not applicable),2026-11-30,month,,2026-12-01
+2287,"Income (including interest income, dividend, coupon income and unrealised gain)/ Average NAV (%) (not applicable)",2026-11-30,month,,2026-12-01
+2288,Market price per fund certificates at the end of period (not applicable),2026-11-30,month,,2026-12-01
+22661,"Fund admin fee, and other fees paid to relating services providers by the fund management company/Average NAV (%)",2026-11-30,month,0.000389437083692311,2026-12-01
+22761,Change of Number of Fund Certificates during the period,2026-11-30,month,-171319.6,2026-12-01
+22762,Change in capital amount during the period (based on par value),2026-11-30,month,-1713196000,2026-12-01
+22781,Number of Fund Certificates redeemed during the period,2026-11-30,month,-1035794.8,2026-12-01
+22782,Net redemption amount during the period (based on par value),2026-11-30,month,-10357948000,2026-12-01
+22841,Number of investors of the Fund at the end of the period,2026-11-30,month,73361,2026-12-01

@@ -100,9 +100,12 @@
     "DCDS_2026_05.xlsx",
     "DCDS_2026_06.xlsx",
     "DCDS_2026_07.xlsx",
-    "DCDS_2026_08.xlsx"
+    "DCDS_2026_08.xlsx",
+    "DCDS_2026_09.xlsx",
+    "DCDS_2026_10.xlsx",
+    "DCDS_2026_11.xlsx"
   ],
-  "latest_period": "2026-08-31",
-  "latest_as_of": "2026-09-03",
-  "updated": "2026-09-11"
+  "latest_period": "2026-11-30",
+  "latest_as_of": "2026-12-01",
+  "updated": "2027-01-02"
 }
